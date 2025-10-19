@@ -3,13 +3,16 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+    --font-poppins: 'Poppins' sans-serif;
+    --font-roboto: 'Roboto' sans-serif;
+
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-poppins: var(--font-poppins);
+  --font-roboto: var(--font-roboto);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +20,12 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+}
+
+@layer utilities{
+    .gradient{
+        background: linear-gradient(-45deg, #302b63, #00bfa8, #1cd8d2);
+    }
 }
 
 body {
